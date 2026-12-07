@@ -1,1 +1,1 @@
-This is an Android Project by Rahim
+This is an Android Projects Studio 
